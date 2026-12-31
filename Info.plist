@@ -4,6 +4,8 @@
 <dict>
     <key>CFBundleExecutable</key>
     <string>raise2-battery</string>
+    <key>CFBundleIconFile</key>
+    <string>AppIcon</string>
     <key>CFBundleIdentifier</key>
     <string>com.tk.raise2-battery</string>
     <key>CFBundleName</key>
