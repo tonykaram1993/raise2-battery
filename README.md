@@ -51,7 +51,7 @@ Only one app can use the USB connection. While Bazecor is open, USB readings wai
   menu opens.
 - `StatusItem` draws the menu bar item and its menu, with pictures from `ItemImage` and `KeyboardIcon`.
 
-`make test` runs the tests.
+`make test` runs the tests. `make icon` redraws the app icon, `AppIcon.icns`, from `KeyboardIcon`.
 
 ## License
 
