@@ -1,5 +1,5 @@
 APP = Raise 2 Battery.app
-APPDIR ?= $(HOME)/Applications
+APPDIR ?= /Applications
 BIN = raise2-battery
 
 .PHONY: build icon test install uninstall clean
